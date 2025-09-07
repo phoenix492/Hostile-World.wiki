@@ -46,3 +46,15 @@ Determines which Source blocks/block tags are transformed into what Target block
   }
 }
 ```
+
+***
+
+### `#hostileworld:becomes_XXX` - Block Tags  
+Blocks with these tags will turn into the corresponding block when fungus attempts to spread to them. Note this simply serves as a shortcut for an entry in the datamap above. 
+`#hostileworld:becomes_mycelium`  
+`#hostileworld:becomes_brown_mushroom`  
+`#hostileworld:becomes_brown_mushroom_block`  
+`#hostileworld:becomes_red_mushroom`  
+`#hostileworld:becomes_red_mushroom_block`  
+`#hostileworld:becomes_mushroom_stem`  
+`#hostileworld:consumed_by_fungus` - Becomes air, meant to evoke the feeling of the fungus consuming the block in question.  
