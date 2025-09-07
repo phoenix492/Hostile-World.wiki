@@ -58,4 +58,4 @@ Blocks with these tags will turn into the corresponding block when fungus attemp
 `#hostileworld:becomes_red_mushroom_block`  
 `#hostileworld:becomes_mushroom_stem`  
 `#hostileworld:consumed_by_fungus` - Becomes air, meant to evoke the feeling of the fungus consuming the block in question.  
-`#hostileworld:becomes_fungus` - Default tag, includes above tags. Used for checking spread eligibility. Blocks added to it and none of the others will become red_mushroom_block by default, however it is recommend you instead assign them to `#hostileworld:becomes_red_mushroom_block` directly.
+`#hostileworld:becomes_fungus` - Default tag, includes above tags. Used for checking spread eligibility. Blocks added to it and none of the others will become red_mushroom_block by default, however it is recommend you instead assign them to `#hostileworld:becomes_red_mushroom_block` directly if this is your desired result.
