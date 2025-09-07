@@ -27,4 +27,22 @@ Allows you to configure specific environmental fungal infection values for diffe
   }
 }
 ```
-See the [NeoForge documentation](https://docs.neoforged.net/docs/1.21.1/resources/server/datamaps/) on datamaps for more info. 
+See the [NeoForge documentation](https://docs.neoforged.net/docs/1.21.1/resources/server/datamaps/) on datamaps for more info.   
+
+***
+
+### `/data_maps/worldgen/biome/fungal_spread_transform.json` - Data Map  
+Determines which Source blocks/block tags are transformed into what Target blocks when fungus spreads to them.  
+```json
+{
+  "values": {
+    "#hostileworld:becomes_brown_mushroom": "minecraft:brown_mushroom",
+    "#hostileworld:becomes_brown_mushroom_block": "minecraft:brown_mushroom_block",
+    "#hostileworld:becomes_mushroom_stem": "minecraft:mushroom_stem",
+    "#hostileworld:becomes_mycelium": "minecraft:mycelium",
+    "#hostileworld:becomes_red_mushroom": "minecraft:red_mushroom",
+    "#hostileworld:becomes_red_mushroom_block": "minecraft:red_mushroom_block",
+    "#hostileworld:consumed_by_fungus": "minecraft:air"
+  }
+}
+```
