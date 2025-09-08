@@ -42,13 +42,32 @@ Each entry is made up of a block or block tag, followed by an object containing 
 ```json
 {
   "values": {
-    "#hostileworld:becomes_brown_mushroom": "minecraft:brown_mushroom",
-    "#hostileworld:becomes_brown_mushroom_block": "minecraft:brown_mushroom_block",
-    "#hostileworld:becomes_mushroom_stem": "minecraft:mushroom_stem",
-    "#hostileworld:becomes_mycelium": "minecraft:mycelium",
-    "#hostileworld:becomes_red_mushroom": "minecraft:red_mushroom",
-    "#hostileworld:becomes_red_mushroom_block": "minecraft:red_mushroom_block",
-    "#hostileworld:consumed_by_fungus": "minecraft:air"
+    "#hostileworld:becomes_brown_mushroom": {
+      "consumeChance": 0.75,
+      "myceliumCheck": true,
+      "target": "minecraft:brown_mushroom"
+    },
+    "#hostileworld:becomes_brown_mushroom_block": {
+      "target": "minecraft:brown_mushroom_block"
+    },
+    "#hostileworld:becomes_mushroom_stem": {
+      "target": "minecraft:mushroom_stem"
+    },
+    "#hostileworld:becomes_mycelium": {
+      "propagationCheck": true,
+      "target": "minecraft:mycelium"
+    },
+    "#hostileworld:becomes_red_mushroom": {
+      "consumeChance": 0.25,
+      "myceliumCheck": true,
+      "target": "minecraft:red_mushroom"
+    },
+    "#hostileworld:becomes_red_mushroom_block": {
+      "target": "minecraft:red_mushroom_block"
+    },
+    "#hostileworld:consumed_by_fungus": {
+      "target": "minecraft:air"
+    }
   }
 }
 ```
