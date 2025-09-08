@@ -32,7 +32,13 @@ See the [NeoForge documentation](https://docs.neoforged.net/docs/1.21.1/resource
 ***
 
 ### `/data_maps/worldgen/biome/fungal_spread_transform.json` - Data Map  
-Determines which Source blocks/block tags are transformed into what Target blocks when fungus spreads to them.  
+Determines which Source blocks/block tags are transformed into what Target blocks when fungus spreads to them, and under what conditions.  
+Each entry is made up of a block or block tag, followed by an object containing a list of configuration options.  
+`target` - What this block/block tag will turn into.  
+`failChance` - Percentage chance as a decimal of spreading to this block failing early. Can be used to "slow down" spread to specific blocks.  
+`consumeChance` - Percentage chance as a decimal that instead of being replaced with the `target` block, this block will instead be replaced by air. Used for grass -> mushrooms by default, since otherwise the density in plains is too high.  
+`myceliumCheck` - Whether to check for the presence of Mycelium under this block before transforming. Used for mushrooms to avoid pop-off and subsequent item drop spam.  
+`propagationCheck` - Whether to perform the same check used when determining if grass like blocks (podzol, mycelium, grass) are able to spread. Used for Mycelium to preserve behavior of not spreading to blocks where it would just be destroyed. 
 ```json
 {
   "values": {
@@ -58,4 +64,3 @@ Blocks with these tags will turn into the corresponding block when fungus attemp
 `#hostileworld:becomes_red_mushroom_block`  
 `#hostileworld:becomes_mushroom_stem`  
 `#hostileworld:consumed_by_fungus` - Becomes air, meant to evoke the feeling of the fungus consuming the block in question.  
-`#hostileworld:becomes_fungus` - Default tag, includes above tags. Used for checking spread eligibility. Blocks added to it and none of the others will become red_mushroom_block by default, however it is recommend you instead assign them to `#hostileworld:becomes_red_mushroom_block` directly if this is your desired result.
